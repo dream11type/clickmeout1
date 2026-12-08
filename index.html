@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080910">
+  <meta name="description" content="CLICKMEOUT — not just a link. An experience.">
+  <title>CLICKMEOUT — An experience</title>
+  <style>
+    :root{color-scheme:dark;--ink:#f4f3fa;--muted:#a3a4b3;--line:rgba(222,224,255,.13);--violet:#a797ff;--blue:#77bfff}
+    *{box-sizing:border-box}html{background:#080910;scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 18% 28%,rgba(92,62,185,.2),transparent 36%),radial-gradient(ellipse at 85% 50%,rgba(49,104,161,.16),transparent 36%),#080910;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}.shell{width:min(1440px,calc(100% - 88px));margin:auto}.topbar{height:94px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:3}.brand{font-size:13px;font-weight:700;letter-spacing:.3em}.brand span{color:#aaa0ff}.top-note,.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#b8b8c8}.top-note{display:flex;align-items:center;gap:12px}.live-dot{height:6px;width:6px;border-radius:100%;background:#a99aff;box-shadow:0 0 14px #9a84ff}.hero{min-height:calc(100svh - 94px);display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:2%;position:relative;padding:28px 0 75px}.copy{position:relative;z-index:2;padding:20px 0}.eyebrow{display:flex;align-items:center;gap:14px;color:#c0b9ee}.eyebrow:before{content:"";width:30px;height:1px;background:var(--violet)}h1{font-size:clamp(54px,8.2vw,128px);line-height:.89;letter-spacing:-.085em;margin:28px 0 24px;font-weight:630}h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(238,237,251,.72)}.tagline{font-size:clamp(12px,1vw,15px);letter-spacing:.25em;color:#d0cfdb;margin:0 0 40px}.sub{color:var(--muted);max-width:360px;line-height:1.75;font-size:14px}.actions{display:flex;align-items:center;gap:24px;margin-top:34px}.button{display:inline-flex;align-items:center;gap:12px;padding:15px 20px;border:1px solid rgba(209,201,255,.42);background:linear-gradient(120deg,rgba(142,121,255,.2),rgba(88,139,203,.08));border-radius:3px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;transition:.3s}.button:hover{border-color:#e3ddff;box-shadow:0 0 28px #8f7aff35;transform:translateY(-2px)}.text-link{font-size:11px;letter-spacing:.12em;color:#b4b4c3}.visual{height:min(68vw,670px);min-height:420px;position:relative;display:grid;place-items:center;perspective:1000px}.visual:before{content:"";position:absolute;width:72%;height:72%;background:radial-gradient(ellipse,rgba(116,84,255,.18),rgba(52,119,178,.08) 42%,transparent 72%);filter:blur(40px)}.scene-link{position:relative;width:min(100%,660px);aspect-ratio:1;display:grid;place-items:center;cursor:pointer;outline:none;transform-style:preserve-3d;transition:filter .4s}.scene-link:focus-visible{outline:1px solid #c9bcff;outline-offset:8px}.scene-link:hover{filter:drop-shadow(0 0 26px rgba(150,133,255,.25))}.scene-link:hover .click-hint{background:#dcd6ff;color:#14121d}.scene-link canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}.fallback{position:absolute;width:47%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 27%,#f2f4ff,#858b9d 15%,#2b2e3b 27%,#090b12 48%,#151724 67%,#7d8499 72%,#151722 76%);box-shadow:inset -28px -24px 60px #010208,inset 9px 5px 25px #fff8,0 30px 80px #000;z-index:0}.fallback:after{content:"";position:absolute;inset:14%;border:1px solid #dfe4ff9c;border-radius:50%;box-shadow:0 0 34px #9687ff42}.scene-link canvas~.fallback{opacity:.22}.orbit{position:absolute;width:88%;height:31%;border:1px solid rgba(165,178,224,.4);border-radius:50%;transform:rotate(-34deg);z-index:0;box-shadow:0 0 18px #8274e21a}.orbit.two{transform:rotate(38deg);width:81%;height:28%;border-color:#9cbeee45}.orbit.three{transform:rotate(72deg);width:82%;height:27%;border-color:#bdacff38}.click-hint{position:absolute;bottom:6%;z-index:2;padding:12px 16px;border:1px solid #d0c8ff6e;border-radius:40px;background:#151421b8;backdrop-filter:blur(12px);font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#e1dcff;transition:.3s}.click-hint b{font-size:13px;margin-right:8px}.visual-label{position:absolute;z-index:2;font-size:9px;letter-spacing:.18em;color:#c9c7d8;opacity:.72}.label-top{top:12%;right:7%}.label-bottom{bottom:15%;left:0}.spark{position:absolute;width:3px;height:3px;background:#ebe6ff;border-radius:50%;box-shadow:0 0 12px 3px #ab97ff80;z-index:2}.s1{top:18%;left:22%}.s2{right:13%;top:37%;background:#88c9ff}.s3{left:16%;bottom:28%}.meta{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-top:1px solid var(--line);font-size:9px;letter-spacing:.19em;text-transform:uppercase;color:#878899}.meta span:last-child{color:#bcaddf}.grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+    @media(max-width:850px){.shell{width:calc(100% - 40px)}.hero{grid-template-columns:1fr;gap:0;padding:72px 0 28px;min-height:auto}.copy{text-align:center}.eyebrow{justify-content:center}.sub{margin:auto}.actions{justify-content:center}.visual{grid-row:1;height:min(95vw,600px);min-height:340px;margin-bottom:12px}.copy{grid-row:2}.label-bottom{left:3%}h1{font-size:clamp(58px,14vw,100px)}.topbar{height:72px}.top-note{font-size:8px}.meta{gap:20px}.meta span:nth-child(2){display:none}}
+    @media(max-width:480px){.shell{width:calc(100% - 32px)}.brand{font-size:11px}.top-note{letter-spacing:.1em}.hero{padding-top:38px}.visual{min-height:300px}.tagline{font-size:10px;letter-spacing:.19em}.actions{gap:16px}.button{padding:14px 15px}.meta{font-size:8px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#top" aria-label="CLICKMEOUT home">C<span>·</span>M</a><div class="top-note"><i class="live-dot"></i> A new way to arrive</div></header>
+    <section class="hero" id="top">
+      <div class="copy"><div class="eyebrow">Independent digital experience</div><h1>CLICK<span>MEOUT</span></h1><p class="tagline">NOT JUST A LINK. AN EXPERIENCE.</p><p class="sub">A single point of entry, reimagined. Step through the signal and see where it takes you.</p><div class="actions"><a class="button destination" href="https://example.com" target="_blank" rel="noopener noreferrer">Enter experience <span aria-hidden="true">↗</span></a><a class="text-link destination" href="https://example.com" target="_blank" rel="noopener noreferrer">Follow the signal&nbsp; ↗</a></div></div>
+      <div class="visual"><a class="scene-link destination" href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="Click to enter the CLICKMEOUT experience, opens in a new tab"><span class="fallback" aria-hidden="true"></span><span class="orbit" aria-hidden="true"></span><span class="orbit two" aria-hidden="true"></span><span class="orbit three" aria-hidden="true"></span><canvas id="scene" aria-hidden="true"></canvas><span class="visual-label label-top">PORTAL 001&nbsp; / &nbsp;LIVE</span><span class="visual-label label-bottom">EST. 2025&nbsp; · &nbsp;ANYWHERE</span><i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><span class="click-hint"><b>↗</b> Click anywhere to enter</span></a></div>
+    </section>
+    <footer class="meta"><span>CLICKMEOUT&nbsp; / &nbsp;A portal to elsewhere</span><span>DESIGNED TO BE FOLLOWED</span><span>© 2025&nbsp; — &nbsp;GO BEYOND</span></footer>
+  </main>
+  <script>
+    // Change the destination here when updating the live experience URL.
+    const DESTINATION_URL = "https://example.com";
+    document.querySelectorAll(".destination").forEach(link => link.href = DESTINATION_URL);
+
+    // Lightweight Three.js scene; the CSS artwork remains as a graceful fallback.
+    const canvas = document.querySelector("#scene");
+    const motionOK = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    import("https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js").then(THREE => {
+      const renderer = new THREE.WebGLRenderer({canvas, alpha:true, antialias:true});
+      renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+      renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(35, 1, .1, 100);
+      camera.position.set(0, 0, 7.2);
+      scene.add(new THREE.AmbientLight(0x9ca9d7, 1.25));
+      const key = new THREE.PointLight(0xe4ddff, 55, 20); key.position.set(-3, 3, 4); scene.add(key);
+      const rim = new THREE.PointLight(0x4c9dff, 45, 20); rim.position.set(3, -1, -3); scene.add(rim);
+      const violet = new THREE.PointLight(0x8b61ff, 35, 15); violet.position.set(-2, -3, 2); scene.add(violet);
+      const sculpture = new THREE.Group(); scene.add(sculpture);
+      const orb = new THREE.Mesh(new THREE.TorusGeometry(1.02, .29, 48, 160), new THREE.MeshPhysicalMaterial({color:0xb8bdcb,metalness:.94,roughness:.19,clearcoat:1,clearcoatRoughness:.12}));
+      orb.rotation.set(.22,.15,0); sculpture.add(orb);
+      const inner = new THREE.Mesh(new THREE.TorusGeometry(.62,.035,16,128), new THREE.MeshStandardMaterial({color:0x9a8cff,metalness:.7,roughness:.22,emissive:0x271c67,emissiveIntensity:.7})); inner.rotation.set(1.15,.4,.3); sculpture.add(inner);
+      const ringMat = new THREE.MeshStandardMaterial({color:0x9ab8e8,metalness:.82,roughness:.26,emissive:0x172b52,emissiveIntensity:.35});
+      [[1.68,.012,.55],[1.83,.009,-.8],[1.55,.01,1.1]].forEach(([radius,tube,tilt])=>{const ring=new THREE.Mesh(new THREE.TorusGeometry(radius,tube,8,180),ringMat);ring.rotation.set(tilt,.25,tilt*.3);sculpture.add(ring)});
+      for(let i=0;i<18;i++){const a=i/18*Math.PI*2;const bead=new THREE.Mesh(new THREE.SphereGeometry(.024,12,12),new THREE.MeshBasicMaterial({color:i%3===0?0xa898ff:0x9bcfff}));bead.position.set(Math.cos(a)*1.84,Math.sin(a)*.67,Math.sin(a*2)*.18);sculpture.add(bead)}
+      const pointer={x:0,y:0};
+      const link=document.querySelector(".scene-link");
+      link.addEventListener("pointermove",e=>{const r=link.getBoundingClientRect();pointer.x=((e.clientX-r.left)/r.width-.5)*2;pointer.y=((e.clientY-r.top)/r.height-.5)*2});
+      link.addEventListener("pointerleave",()=>{pointer.x=0;pointer.y=0});
+      const resize=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};
+      new ResizeObserver(resize).observe(canvas);
+      const clock=new THREE.Clock();
+      function render(){requestAnimationFrame(render);const t=clock.getElapsedTime();if(motionOK){sculpture.rotation.y=t*.14+pointer.x*.18;sculpture.rotation.x=Math.sin(t*.23)*.08+pointer.y*.12;inner.rotation.z=t*.12}renderer.render(scene,camera)}
+      resize();render();
+    }).catch(()=>{ /* CSS-rendered sculpture remains visible if WebGL or the CDN is unavailable. */ });
+  </script>
+</body>
+</html>
